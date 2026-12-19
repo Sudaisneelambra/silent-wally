@@ -1581,6 +1581,7 @@ button {
 .metric-value {
   font-size: clamp(1.45rem, 2.4vw, 2rem);
   font-weight: 800;
+  font-variant-numeric: tabular-nums;
   color: #fde047;
   line-height: 1.1;
 }

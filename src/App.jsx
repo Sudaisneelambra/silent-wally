@@ -2,6 +2,7 @@ import React, { useEffect, useRef, useState } from "react";
 import LocationsMapSection from "./components/LocationsMapSection.jsx";
 import ProductDeckShowcase from "./components/ProductDeckShowcase.jsx";
 import FirecrackerCanvas from "./components/FirecrackerCanvas.jsx";
+import ScaleMetricsGrid from "./components/ScaleMetricsGrid.jsx";
 import silentValleyLogoUrl from "./assets/silent-valley-logo.png";
 import candyValleyLogoUrl from "./assets/candy-valley-logo.png";
 import philippinesFoodUrl from "./assets/philippines-food.jpg";
@@ -314,15 +315,7 @@ export default function App() {
             ))}
           </div>
 
-          <div className="metrics-grid">
-            {SCALE_METRICS.map((metric) => (
-              <div key={metric.label} className="metric-card">
-                <span className="metric-value">{metric.value}</span>
-                <span className="metric-label">{metric.label}</span>
-                <span className="metric-detail">{metric.detail}</span>
-              </div>
-            ))}
-          </div>
+          <ScaleMetricsGrid metrics={SCALE_METRICS} />
         </div>
       </section>
 
