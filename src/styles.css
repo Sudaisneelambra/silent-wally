@@ -3436,12 +3436,12 @@ button {
   }
 
   .hero-nav {
-    padding: 12px 16px;
-    gap: 8px;
+    padding: 14px 18px 10px;
+    gap: 10px;
   }
 
   .brand-logo-btn {
-    padding: 3px 6px;
+    padding: 4px 8px;
   }
 
   .brand-logo-img {
@@ -3454,29 +3454,30 @@ button {
 
   .btn-ghost,
   .btn-primary {
-    padding: 7px 12px;
-    font-size: 0.75rem;
+    padding: 8px 13px;
+    font-size: 0.76rem;
   }
 
   .hero-container {
-    padding: 8px 16px 32px;
-    gap: 22px;
+    padding: 12px 18px 34px;
+    gap: 20px;
   }
 
   .hero-eyebrow {
-    font-size: 0.65rem;
+    font-size: 0.62rem;
     padding: 4px 10px;
+    letter-spacing: 0.1em;
     margin-bottom: 10px;
   }
 
   .hero-title {
-    font-size: clamp(1.65rem, 7vw, 2.2rem);
-    line-height: 1.1;
+    font-size: clamp(1.48rem, 6.2vw, 1.92rem);
+    line-height: 1.14;
   }
 
   .hero-subtitle {
-    font-size: 0.86rem;
-    line-height: 1.48;
+    font-size: 0.84rem;
+    line-height: 1.5;
     margin-top: 10px;
   }
 
@@ -3486,21 +3487,63 @@ button {
   }
 
   .hero-highlights span {
-    padding: 4px 10px;
-    font-size: 0.68rem;
+    padding: 4px 9px;
+    font-size: 0.66rem;
   }
 
   .hero-actions {
+    width: 100%;
     margin-top: 16px;
+    gap: 10px;
+  }
+
+  .hero-cta,
+  .hero-cta-secondary {
+    flex: 1 1 0;
+    text-align: center;
+    padding: 10px 12px;
+    font-size: 0.8rem;
   }
 
   .hero-featured-pair {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
     margin-top: 18px;
   }
 
+  .hero-line-card {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px;
+    gap: 8px;
+    border-radius: 14px;
+  }
+
+  .hero-line-thumb {
+    width: 100%;
+    height: 46px;
+    border-radius: 9px;
+  }
+
+  .hero-line-kicker {
+    font-size: 0.56rem;
+  }
+
+  .hero-line-text strong {
+    font-size: 0.8rem;
+  }
+
+  .hero-line-text span:last-child {
+    display: none;
+  }
+
+  .hero-truck-blend {
+    width: min(330px, 90%);
+    margin-top: 4px;
+  }
+
   .hero-truck-img {
-    max-height: 320px;
+    max-height: 225px;
   }
 
   .details-section {
