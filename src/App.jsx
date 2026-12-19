@@ -7,6 +7,7 @@ import candyValleyLogoUrl from "./assets/candy-valley-logo.png";
 import philippinesFoodUrl from "./assets/philippines-food.jpg";
 import heroGlobeBgUrl from "./assets/hero-globe-bg.jpg";
 import silentValleyTruckUrl from "./assets/silent-valley-truck.png";
+import logisticsUrl from "./assets/logisticts.png";
 import {
   ABOUT_PILLARS,
   CANDY_VALLEY_BRAND,
@@ -321,55 +322,6 @@ export default function App() {
                 <span className="metric-detail">{metric.detail}</span>
               </div>
             ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ============================================================
-          SECTION 3: DEDICATED OUR FOUNDER SECTION
-      ============================================================ */}
-      <section
-        ref={founderRef}
-        id="founder"
-        className="company-section alt-bg founder-section"
-        aria-label="Our Founder"
-      >
-        <div className="section-inner">
-          <div className="founder-layout">
-            <div className="founder-photo-col">
-              <div className="founder-frame">
-                {FOUNDER_DATA.image ? (
-                  <img
-                    src={FOUNDER_DATA.image}
-                    alt={`${FOUNDER_DATA.name} — ${FOUNDER_DATA.designation}`}
-                    className="founder-photo-img"
-                  />
-                ) : (
-                  <FreeImageSlot
-                    label={FOUNDER_DATA.imageSlotLabel}
-                    hint={FOUNDER_DATA.imageSlotHint}
-                    variant="portrait"
-                  />
-                )}
-              </div>
-            </div>
-
-            <div className="founder-copy-col">
-              <span className="section-eyebrow">{FOUNDER_DATA.eyebrow}</span>
-              <h2 className="section-title">{FOUNDER_DATA.name}</h2>
-              <p className="founder-designation">{FOUNDER_DATA.designation}</p>
-
-              <blockquote className="founder-quote">“{FOUNDER_DATA.quote}”</blockquote>
-              <p className="founder-message">{FOUNDER_DATA.message}</p>
-
-              <div className="founder-milestones">
-                {FOUNDER_DATA.milestones.map((item) => (
-                  <span key={item} className="founder-milestone-pill">
-                    {item}
-                  </span>
-                ))}
-              </div>
-            </div>
           </div>
         </div>
       </section>
@@ -713,12 +665,76 @@ export default function App() {
                 </div>
               </div>
 
-              <div className="vision-free-slot-wrap">
-                <FreeImageSlot
+              <div className=""
+                style={{
+                  borderRadius:"10px",
+                  overflow:"hidden"
+                }}
+              >
+                <img
+                    src={logisticsUrl}
+                    alt="Logistics / Warehouse Visual"
+                    className=" "
+                    style={{
+                      width:"100%",
+                      height:"100%",
+                      objectFit:"cover"
+                    }}
+                />
+                {/* <FreeImageSlot
                   label="Logistics / Warehouse Visual"
                   hint="Optional free image space — add fleet or warehouse photo later"
                   variant="landscape"
-                />
+                /> */}
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+       {/* ============================================================
+          SECTION 3: DEDICATED OUR FOUNDER SECTION
+      ============================================================ */}
+      <section
+        ref={founderRef}
+        id="founder"
+        className="company-section alt-bg founder-section"
+        aria-label="Our Founder"
+      >
+        <div className="section-inner">
+          <div className="founder-layout">
+            <div className="founder-photo-col">
+              <div className="founder-frame">
+                {FOUNDER_DATA.image ? (
+                  <img
+                    src={FOUNDER_DATA.image}
+                    alt={`${FOUNDER_DATA.name} — ${FOUNDER_DATA.designation}`}
+                    className="founder-photo-img"
+                  />
+                ) : (
+                  <FreeImageSlot
+                    label={FOUNDER_DATA.imageSlotLabel}
+                    hint={FOUNDER_DATA.imageSlotHint}
+                    variant="portrait"
+                  />
+                )}
+              </div>
+            </div>
+
+            <div className="founder-copy-col">
+              <span className="section-eyebrow">{FOUNDER_DATA.eyebrow}</span>
+              <h2 className="section-title">{FOUNDER_DATA.name}</h2>
+              <p className="founder-designation">{FOUNDER_DATA.designation}</p>
+
+              <blockquote className="founder-quote">“{FOUNDER_DATA.quote}”</blockquote>
+              <p className="founder-message">{FOUNDER_DATA.message}</p>
+
+              <div className="founder-milestones">
+                {FOUNDER_DATA.milestones.map((item) => (
+                  <span key={item} className="founder-milestone-pill">
+                    {item}
+                  </span>
+                ))}
               </div>
             </div>
           </div>
